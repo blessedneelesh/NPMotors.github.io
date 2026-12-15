@@ -1,6 +1,6 @@
 # Overview
 
-This document is the Software Requirements Specification (SRS) for AutoPlex Motors, a dealership management system covering master data (customers, employees, vendors), vehicle and parts inventory, banking (bank accounts, internal transaction ledger, simulated bank statements, transfers), sales invoicing, accounts receivable and payable, corrections, statement adjustments, and Profit & Loss reporting. It converts the 31 incremental user stories (plus Story 13.1) into testable "shall" requirements and groups them by feature (for example, everything about the customer form sits under one "Customer Management" feature).
+This document is the Software Requirements Specification (SRS) for NPMotors, a dealership management system covering master data (customers, employees, vendors), vehicle and parts inventory, banking (bank accounts, internal transaction ledger, simulated bank statements, transfers), sales invoicing, accounts receivable and payable, corrections, statement adjustments, and Profit & Loss reporting. It converts the 31 incremental user stories (plus Story 13.1) into testable "shall" requirements and groups them by feature (for example, everything about the customer form sits under one "Customer Management" feature).
 
 Banking is built before receivables and payables. Every customer payment is saved directly as a Bank Receipt and every vendor payment directly as a Bank Payment, so no separate Customer Payment or Vendor Payment table exists.
 
@@ -72,7 +72,7 @@ Banking is built before receivables and payables. Every customer payment is save
     4. FR-STM-04: The system shall calculate New Running Balance = Previous Running Balance + Deposit − Withdrawal, in statement-date order. *[S9]*
     5. FR-STM-05: The system shall filter the statement list by account, month, and type. *[S9]*
 10. **Bank Transfer Form**
-    1. FR-TRF-01: The system shall let an accountant move money between two different, active AutoPlex bank accounts. *[S10]*
+    1. FR-TRF-01: The system shall let an accountant move money between two different, active NPMotors bank accounts. *[S10]*
     2. FR-TRF-02: The system shall require amount greater than zero and not above the source balance. *[S10]*
     3. FR-TRF-03: The system shall create one outgoing and one incoming Transaction sharing a transfer reference, updating both balances together. *[S10]*
     4. FR-TRF-04: The system shall create a separate statement line for each side of the transfer. *[S10]*

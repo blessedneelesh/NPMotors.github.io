@@ -243,7 +243,7 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <p class="hero-eyebrow">CIS 641 · Software Analysis &amp; Design</p>
+    <p class="hero-eyebrow">SE 511 · Introduction to Software Engineering</p>
     <h1>NPMotors</h1>
     <p>A connected view of dealership operations, from vehicle inventory and sales to banking, receivables, and reporting.</p>
     <div class="hero-actions">
@@ -274,17 +274,10 @@
     <h2>Project Overview</h2>
     <div class="card">
       <p>
-        <strong>NPMotors</strong> is the term project for CIS641 Software Analysis and Design. It is a
-        software system that helps a vehicle dealership manage its day-to-day business. It tracks the
-        vehicles a dealership buys from vendors, the customers it sells to, the money owed in each
-        direction, the bank accounts through which money moves, and the resulting profit and loss.
+        <strong>NPMotors</strong> is the term project for SE 511 Introduction to Software Engineering. It is a software system that helps a vehicle dealership manage its day-to-day business. It tracks the vehicles a dealership buys from vendors, the customers it sells to, the money owed in each direction, the bank accounts through which money moves, and the resulting profit and loss.
       </p>
       <p>
-        The system is delivered as 31 small, incremental user stories in nine phases. Each story can be
-        built, tested, and merged on its own and depends only on earlier stories. Banking is built
-        <em>before</em> receivables and payables, so every customer payment is saved directly as a
-        Bank Receipt and every vendor payment directly as a Bank Payment. No temporary payment
-        tables are needed and nothing has to be migrated later.
+        The system was delivered as 31 small, incremental user stories in nine phases, and all 31 have now been completed. Each story was built, tested, and merged on its own and depended only on earlier stories. Banking was built before receivables and payables, so every customer payment is saved directly as a Bank Receipt and every vendor payment directly as a Bank Payment. No temporary payment tables were needed and nothing had to be migrated later.
       </p>
     </div>
 
@@ -342,14 +335,6 @@
       </ul>
     </div>
 
-    <h3>Data model notes</h3>
-    <div class="card">
-      <ul>
-        <li><strong>Bank Receipt</strong> links to the Sales Invoice (<code>salesInvoiceId</code>) and, when one exists, the AR Invoice (<code>arInvoiceId</code>). A fully paid sale has no AR Invoice, so the Sales Invoice link ties its receipt to the sale.</li>
-        <li><strong>Bank Payment</strong> links to the Vehicle (<code>vehicleId</code>) and, when one exists, the AP Bill (<code>apBillId</code>).</li>
-        <li>No Customer Payment or Vendor Payment table is used.</li>
-      </ul>
-    </div>
   </section>
 
   <!-- 2. ARTIFACTS -->

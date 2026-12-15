@@ -1,4 +1,4 @@
-# AutoPlex Motors: Incremental User Stories
+# NPMotors: Incremental User Stories
 
 Each story below is small enough to build, test, and merge to main on its own. A story depends only on earlier stories. Every **Not yet** line says what is deliberately left out and which later story adds it, so no story refers to a table that does not exist yet.
 
@@ -25,12 +25,6 @@ Banking is built before receivables and payables. Every customer payment is save
 - Validation errors are shown before posting.
 - Every receipt and payment has a bank account. Cash uses a Cash on hand account.
 - Every posted receipt, payment, transfer, and adjustment creates exactly one Transaction and one statement line.
-
-## Data model notes
-
-- Bank Receipt links to the Sales Invoice (`salesInvoiceId`) and, when one exists, the AR Invoice (`arInvoiceId`). A fully paid sale has no AR Invoice, so the Sales Invoice link is what ties its receipt to the sale.
-- Bank Payment links to the Vehicle (`vehicleId`) and, when one exists, the AP Bill (`apBillId`), for the same reason.
-- No Customer Payment or Vendor Payment table is used.
 
 ## Phase 1: Master data
 
@@ -213,7 +207,7 @@ As an accountant,
 
 **so that:**
 
-- AutoPlex can track cash held at different institutions
+- NPMotors can track cash held at different institutions
 
 **Not yet:** transactions and statement lines (Stories 8 and 9), receipts (Story 14), and payments (Story 19).
 
@@ -291,7 +285,7 @@ Previous Running Balance + Deposit − Withdrawal
 
 As an accountant,
 
-**I want to:** move money between two AutoPlex bank accounts
+**I want to:** move money between two NPMotors bank accounts
 
 **so that:**
 
