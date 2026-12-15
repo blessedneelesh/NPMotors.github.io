@@ -293,11 +293,11 @@ This matrix traces each of the 32 incremental user stories (Stories 1 to 31, plu
 | SD-16 | [Sequence: Story 16](../artifacts/sequenceDiagram/story16.png) | S16 |
 | SD-17 | [Sequence: Story 17](../artifacts/sequenceDiagram/story17.png) | S17 |
 | SD-18 | [Sequence: Story 18](../artifacts/sequenceDiagram/story18.png) | S18 |
-| OD-14 | [Object: Story 14](../artifacts/objectDiagram/AutoPlex_Story14_Object_Diagram.png) | S14 |
-| OD-14-15 | [Object: Stories 14–15 multiple payments](../artifacts/objectDiagram/AutoPlex_Story14_15_Multiple_Payments_Object_Diagram.png) | S14, S15 |
-| SM-INV | [State machine: Sales Invoice and AR Invoice (Stories 11–15)](../artifacts/stateMachineDiagram/AutoPlex_Story14_15_State_Machine_Diagram.png) | S11, S12, S13, S14, S15 |
+| OD-14 | [Object: Story 14](../artifacts/objectDiagram/NPMotors_Story14_Object_Diagram.png) | S14 |
+| OD-14-15 | [Object: Stories 14–15 multiple payments](../artifacts/objectDiagram/NPMotors_Story14_15_Multiple_Payments_Object_Diagram.png) | S14, S15 |
+| SM-INV | [State machine: Sales Invoice and AR Invoice (Stories 11–15)](../artifacts/stateMachineDiagram/NPMotors_Story14_15_State_Machine_Diagram.png) | S11, S12, S13, S14, S15 |
 | SM-VEH | [State machine: Vehicle](../artifacts/stateMachineDiagram/Vehicle.png) | S4, S12, S13 |
-| SM-14 | [State machine: Story 14](../artifacts/stateMachineDiagram/AutoPlex_Story14_State_Machine_Diagram.png) | S14 |
+| SM-14 | [State machine: Story 14](../artifacts/stateMachineDiagram/NPMotors_Story14_State_Machine_Diagram.png) | S14 |
 | ERD | [Entity relationship diagram v3](../artifacts/ERDiagram/autoplex_motors_erd_v3.png) | S1 to S25 |
 
 ## Test Case Catalog
