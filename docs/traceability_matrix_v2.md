@@ -298,7 +298,7 @@ This matrix traces each of the 32 incremental user stories (Stories 1 to 31, plu
 | SM-INV | [State machine: Sales Invoice and AR Invoice (Stories 11–15)](../artifacts/stateMachineDiagram/NPMotors_Story14_15_State_Machine_Diagram.png) | S11, S12, S13, S14, S15 |
 | SM-VEH | [State machine: Vehicle](../artifacts/stateMachineDiagram/Vehicle.png) | S4, S12, S13 |
 | SM-14 | [State machine: Story 14](../artifacts/stateMachineDiagram/NPMotors_Story14_State_Machine_Diagram.png) | S14 |
-| ERD | [Entity relationship diagram v3](../artifacts/ERDiagram/autoplex_motors_erd_v3.png) | S1 to S25 |
+| ERD | [Entity relationship diagram v3](../artifacts/ERDiagram/NPMotors_erd_v3.png) | S1 to S25 |
 
 ## Test Case Catalog
 
