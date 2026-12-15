@@ -243,7 +243,7 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <p class="hero-eyebrow">CIS 641 · Software Analysis &amp; Design</p>
+    <p class="hero-eyebrow">SE 511 · Introduction to Software Engineering</p>
     <h1>NPMotors</h1>
     <p>A connected view of dealership operations, from vehicle inventory and sales to banking, receivables, and reporting.</p>
     <div class="hero-actions">
@@ -274,17 +274,10 @@
     <h2>Project Overview</h2>
     <div class="card">
       <p>
-        <strong>NPMotors</strong> is the term project for CIS641 Software Analysis and Design. It is a
-        software system that helps a vehicle dealership manage its day-to-day business. It tracks the
-        vehicles a dealership buys from vendors, the customers it sells to, the money owed in each
-        direction, the bank accounts through which money moves, and the resulting profit and loss.
+        <strong>NPMotors</strong> is the term project for SE 511 Introduction to Software Engineering. It is a software system that helps a vehicle dealership manage its day-to-day business. It tracks the vehicles a dealership buys from vendors, the customers it sells to, the money owed in each direction, the bank accounts through which money moves, and the resulting profit and loss.
       </p>
       <p>
-        The system is delivered as 31 small, incremental user stories in nine phases. Each story can be
-        built, tested, and merged on its own and depends only on earlier stories. Banking is built
-        <em>before</em> receivables and payables, so every customer payment is saved directly as a
-        Bank Receipt and every vendor payment directly as a Bank Payment. No temporary payment
-        tables are needed and nothing has to be migrated later.
+        The system was delivered as 31 small, incremental user stories in nine phases, and all 31 have now been completed. Each story was built, tested, and merged on its own and depended only on earlier stories. Banking was built before receivables and payables, so every customer payment is saved directly as a Bank Receipt and every vendor payment directly as a Bank Payment. No temporary payment tables were needed and nothing had to be migrated later.
       </p>
     </div>
 
@@ -342,14 +335,6 @@
       </ul>
     </div>
 
-    <h3>Data model notes</h3>
-    <div class="card">
-      <ul>
-        <li><strong>Bank Receipt</strong> links to the Sales Invoice (<code>salesInvoiceId</code>) and, when one exists, the AR Invoice (<code>arInvoiceId</code>). A fully paid sale has no AR Invoice, so the Sales Invoice link ties its receipt to the sale.</li>
-        <li><strong>Bank Payment</strong> links to the Vehicle (<code>vehicleId</code>) and, when one exists, the AP Bill (<code>apBillId</code>).</li>
-        <li>No Customer Payment or Vendor Payment table is used.</li>
-      </ul>
-    </div>
   </section>
 
   <!-- 2. ARTIFACTS -->
@@ -496,9 +481,49 @@
           <figcaption>Story 18: Customer balances</figcaption>
           <a class="img-link" href="artifacts/classDiagram/DomainClassDiagram/story18.png"><img src="artifacts/classDiagram/DomainClassDiagram/story18.png" alt="Domain class diagram for Story 18: Customer balances" loading="lazy"></a>
         </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 19: Vehicle purchase payment condition and AP</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DomainClassDiagram/Story19.png"><img src="artifacts/classDiagram/DomainClassDiagram/Story19.png" alt="Domain class diagram for Story 19: Vehicle purchase payment condition and AP" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 20: Record a later vendor payment</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DomainClassDiagram/Story20.png"><img src="artifacts/classDiagram/DomainClassDiagram/Story20.png" alt="Domain class diagram for Story 20: Record a later vendor payment" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 21: Record a payment not linked to AP</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DomainClassDiagram/Story21.png"><img src="artifacts/classDiagram/DomainClassDiagram/Story21.png" alt="Domain class diagram for Story 21: Record a payment not linked to AP" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 22: AP list and aging</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DomainClassDiagram/Story22.png"><img src="artifacts/classDiagram/DomainClassDiagram/Story22.png" alt="Domain class diagram for Story 22: AP list and aging" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 23: Reverse a banking transaction</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DomainClassDiagram/Story23.png"><img src="artifacts/classDiagram/DomainClassDiagram/Story23.png" alt="Domain class diagram for Story 23: Reverse a banking transaction" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 26: Revenue</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DomainClassDiagram/Story26.png"><img src="artifacts/classDiagram/DomainClassDiagram/Story26.png" alt="Domain class diagram for Story 26: Revenue" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 27: Cost of goods sold</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DomainClassDiagram/Story27.png"><img src="artifacts/classDiagram/DomainClassDiagram/Story27.png" alt="Domain class diagram for Story 27: Cost of goods sold" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 28: Operating expenses</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DomainClassDiagram/Story28.png"><img src="artifacts/classDiagram/DomainClassDiagram/Story28.png" alt="Domain class diagram for Story 28: Operating expenses" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 29: Profit &amp; Loss report</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DomainClassDiagram/Story29.png"><img src="artifacts/classDiagram/DomainClassDiagram/Story29.png" alt="Domain class diagram for Story 29: Profit and Loss report" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 30: Compare periods</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DomainClassDiagram/Story30.png"><img src="artifacts/classDiagram/DomainClassDiagram/Story30.png" alt="Domain class diagram for Story 30: Compare periods" loading="lazy"></a>
+        </figure>
         <div class="slide-controls">
           <button class="slide-button prev" type="button" aria-label="Show previous diagram">Previous</button>
-          <span class="slide-indicator" aria-live="polite">Diagram 1 of 18</span>
+          <span class="slide-indicator" aria-live="polite">Diagram 1 of 28</span>
           <button class="slide-button next" type="button" aria-label="Show next diagram">Next</button>
         </div>
       </div>
@@ -578,9 +603,49 @@
           <figcaption>Story 18: Customer balances</figcaption>
           <a class="img-link" href="artifacts/classDiagram/DetailClassDiagram/story18.png"><img src="artifacts/classDiagram/DetailClassDiagram/story18.png" alt="Detailed class diagram for Story 18: Customer balances" loading="lazy"></a>
         </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 19: Vehicle purchase payment condition and AP</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DetailClassDiagram/Story19.png"><img src="artifacts/classDiagram/DetailClassDiagram/Story19.png" alt="Detailed class diagram for Story 19: Vehicle purchase payment condition and AP" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 20: Record a later vendor payment</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DetailClassDiagram/Story20.png"><img src="artifacts/classDiagram/DetailClassDiagram/Story20.png" alt="Detailed class diagram for Story 20: Record a later vendor payment" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 21: Record a payment not linked to AP</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DetailClassDiagram/Story21.png"><img src="artifacts/classDiagram/DetailClassDiagram/Story21.png" alt="Detailed class diagram for Story 21: Record a payment not linked to AP" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 22: AP list and aging</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DetailClassDiagram/Story22%20with%20private%20service%20methods.png"><img src="artifacts/classDiagram/DetailClassDiagram/Story22%20with%20private%20service%20methods.png" alt="Detailed class diagram for Story 22: AP list and aging" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 23: Reverse a banking transaction</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DetailClassDiagram/Story23%20with%20private%20service%20methods.png"><img src="artifacts/classDiagram/DetailClassDiagram/Story23%20with%20private%20service%20methods.png" alt="Detailed class diagram for Story 23: Reverse a banking transaction" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 26: Revenue</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DetailClassDiagram/Story26.png"><img src="artifacts/classDiagram/DetailClassDiagram/Story26.png" alt="Detailed class diagram for Story 26: Revenue" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 27: Cost of goods sold</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DetailClassDiagram/Story27.png"><img src="artifacts/classDiagram/DetailClassDiagram/Story27.png" alt="Detailed class diagram for Story 27: Cost of goods sold" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 28: Operating expenses</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DetailClassDiagram/Story28.png"><img src="artifacts/classDiagram/DetailClassDiagram/Story28.png" alt="Detailed class diagram for Story 28: Operating expenses" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 29: Profit &amp; Loss report</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DetailClassDiagram/Story29.png"><img src="artifacts/classDiagram/DetailClassDiagram/Story29.png" alt="Detailed class diagram for Story 29: Profit and Loss report" loading="lazy"></a>
+        </figure>
+        <figure class="artifact slide">
+          <figcaption>Story 30: Compare periods</figcaption>
+          <a class="img-link" href="artifacts/classDiagram/DetailClassDiagram/Story30.png"><img src="artifacts/classDiagram/DetailClassDiagram/Story30.png" alt="Detailed class diagram for Story 30: Compare periods" loading="lazy"></a>
+        </figure>
         <div class="slide-controls">
           <button class="slide-button prev" type="button" aria-label="Show previous diagram">Previous</button>
-          <span class="slide-indicator" aria-live="polite">Diagram 1 of 18</span>
+          <span class="slide-indicator" aria-live="polite">Diagram 1 of 28</span>
           <button class="slide-button next" type="button" aria-label="Show next diagram">Next</button>
         </div>
       </div>
@@ -643,11 +708,11 @@
       </figure>
       <figure class="artifact slide">
         <figcaption>Story 14: Payment condition, receipt, and AR</figcaption>
-        <a class="img-link" href="artifacts/stateMachineDiagram/AutoPlex_Story14_State_Machine_Diagram.png"><img src="artifacts/stateMachineDiagram/AutoPlex_Story14_State_Machine_Diagram.png" alt="State machine diagram for Story 14: Payment condition, receipt, and AR" loading="lazy"></a>
+        <a class="img-link" href="artifacts/stateMachineDiagram/NPMotors_Story14_State_Machine_Diagram.png"><img src="artifacts/stateMachineDiagram/NPMotors_Story14_State_Machine_Diagram.png" alt="State machine diagram for Story 14: Payment condition, receipt, and AR" loading="lazy"></a>
       </figure>
       <figure class="artifact slide">
         <figcaption>Stories 14–15: Receipt and later customer payments</figcaption>
-        <a class="img-link" href="artifacts/stateMachineDiagram/AutoPlex_Story14_15_State_Machine_Diagram.png"><img src="artifacts/stateMachineDiagram/AutoPlex_Story14_15_State_Machine_Diagram.png" alt="State machine diagram for Stories 14 and 15: receipt and later customer payments" loading="lazy"></a>
+        <a class="img-link" href="artifacts/stateMachineDiagram/NPMotors_Story14_15_State_Machine_Diagram.png"><img src="artifacts/stateMachineDiagram/NPMotors_Story14_15_State_Machine_Diagram.png" alt="State machine diagram for Stories 14 and 15: receipt and later customer payments" loading="lazy"></a>
       </figure>
       <div class="slide-controls">
         <button class="slide-button prev" type="button" aria-label="Show previous diagram">Previous</button>
@@ -663,11 +728,11 @@
     <div class="slideshow" id="objectSlides" data-label="Diagram" aria-label="Object diagrams">
       <figure class="artifact slide active">
         <figcaption>Story 14: Payment condition, receipt, and AR</figcaption>
-        <a class="img-link" href="artifacts/objectDiagram/AutoPlex_Story14_Object_Diagram.png"><img src="artifacts/objectDiagram/AutoPlex_Story14_Object_Diagram.png" alt="Object diagram for Story 14: Payment condition, receipt, and AR" loading="lazy"></a>
+        <a class="img-link" href="artifacts/objectDiagram/NPMotors_Story14_Object_Diagram.png"><img src="artifacts/objectDiagram/NPMotors_Story14_Object_Diagram.png" alt="Object diagram for Story 14: Payment condition, receipt, and AR" loading="lazy"></a>
       </figure>
       <figure class="artifact slide">
         <figcaption>Stories 14–15: Multiple payments</figcaption>
-        <a class="img-link" href="artifacts/objectDiagram/AutoPlex_Story14_15_Multiple_Payments_Object_Diagram.png"><img src="artifacts/objectDiagram/AutoPlex_Story14_15_Multiple_Payments_Object_Diagram.png" alt="Object diagram for Stories 14 and 15: multiple payments" loading="lazy"></a>
+        <a class="img-link" href="artifacts/objectDiagram/NPMotors_Story14_15_Multiple_Payments_Object_Diagram.png"><img src="artifacts/objectDiagram/NPMotors_Story14_15_Multiple_Payments_Object_Diagram.png" alt="Object diagram for Stories 14 and 15: multiple payments" loading="lazy"></a>
       </figure>
       <div class="slide-controls">
         <button class="slide-button prev" type="button" aria-label="Show previous diagram">Previous</button>
